@@ -1,0 +1,15 @@
+name = "Recicle"
+default_targets = ["win32", "win64"]
+build_directory = "makelove-build"
+love_version = "11.5"
+
+love_files = [
+    "+*",
+    "+./modulos/*",
+    "+./Imagens/*",
+    "-*/.*",
+    "-./makelove-build/*",
+    "-./makelove.toml",
+    "-./.git/*",
+    "-./.vscode/*",
+]
